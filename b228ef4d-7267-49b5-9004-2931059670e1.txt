@@ -1,0 +1,287 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+}
+
+.sr-only {
+    display: none;
+}
+
+/* Header */
+header {
+    background-color: white;
+    padding: 18px 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header > div {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e40af;
+    white-space: nowrap;
+}
+
+/* Search bar */
+.search-bar {
+    flex: 1;
+}
+
+.search-bar input {
+    width: 100%;
+    max-width: 350px;
+    padding: 11px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* Navigation links */
+header a {
+    color: black;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+header a:hover {
+    color: #2563eb;
+}
+
+/* Profile */
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Main section */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.container h1 {
+    font-size: 36px;
+    text-align: center;
+    color: #172554;
+    margin-bottom: 35px;
+}
+
+/* Select section */
+.container > div {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: white;
+}
+
+/* Primary button */
+.btn-primary {
+    display: block;
+    margin: 25px auto 0;
+    padding: 13px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+/* Results box */
+.results-box {
+    margin-top: 25px;
+}
+
+.paper-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-top: 10px;
+    background-color: #f8fafc;
+}
+
+.paper-item a {
+    padding: 8px 14px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.paper-item a:hover {
+    background-color: #1d4ed8;
+}
+
+/* Card sections */
+.grid-card {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.grid-card h3 {
+    color: #172554;
+}
+
+/* Department heading */
+body > h3 {
+    max-width: 1100px;
+    margin: 35px auto 15px;
+    padding: 0 20px;
+    color: #172554;
+}
+
+/* Branch grid */
+.branch-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.branch-card {
+    text-align: center;
+    padding: 25px 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f8fafc;
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.branch-card:hover {
+    transform: translateY(-3px);
+    border-color: #2563eb;
+}
+
+.branch-card i {
+    font-size: 30px;
+    color: #2563eb;
+}
+
+.branch-card h4 {
+    margin-bottom: 0;
+}
+
+/* Utility links */
+.utility-list {
+    list-style: none;
+    padding: 0;
+}
+
+.utility-list li {
+    margin: 15px 0;
+}
+
+.utility-list a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.utility-list a:hover {
+    text-decoration: underline;
+}
+
+/* Contribution button */
+.btn-secondary {
+    padding: 12px 20px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: #15803d;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding: 25px;
+    background-color: #172554;
+    color: white;
+    text-align: center;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    header > div {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .search-bar input {
+        max-width: 100%;
+    }
+
+    header a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .profile-avatar {
+        margin: auto;
+    }
+
+    .container h1 {
+        font-size: 28px;
+    }
+
+    .branch-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
